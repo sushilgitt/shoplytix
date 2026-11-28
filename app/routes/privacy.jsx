@@ -5,8 +5,8 @@ const wrap = {
   maxWidth: 760,
   margin: "0 auto",
   padding: "48px 24px",
-  fontFamily: "Inter, system-ui, sans-serif",
-  color: "#0b1626",
+  fontFamily: "Manrope, system-ui, sans-serif",
+  color: "#111827",
   lineHeight: 1.65,
   fontSize: 14.5,
 };

@@ -184,13 +184,13 @@ export default function Surveys() {
                     <div style={{ fontSize: 12, color: "var(--st-muted)" }}>{s.question}</div>
                   </td>
                   <td>
-                    <span className="st-pill st-pill-violet">
+                    <span className="st-pill st-pill-teal">
                       {s.type === "text" ? "Free text" : s.type === "rating" ? "Rating" : "Choice"}
                     </span>
                   </td>
                   <td>
                     {s.status === "active" ? (
-                      <span className="st-pill st-pill-teal">Active</span>
+                      <span className="st-pill st-pill-indigo">Active</span>
                     ) : (
                       <span className="st-pill st-pill-amber">Paused</span>
                     )}

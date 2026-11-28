@@ -34,13 +34,13 @@ export default function SurveyDetail() {
     summary = (
       <>
         <div className="st-tiles">
-          <StatTile label="Responses" value={responses.length.toLocaleString()} accent="teal" />
-          <StatTile label="Average rating" value={avg ? avg.toFixed(1) + " / 5" : "—"} accent="violet" />
+          <StatTile label="Responses" value={responses.length.toLocaleString()} accent="indigo" />
+          <StatTile label="Average rating" value={avg ? avg.toFixed(1) + " / 5" : "—"} accent="teal" />
         </div>
         <div className="st-panel" style={{ marginBottom: 12 }}>
           <h3 className="st-panel-title">Rating distribution</h3>
           <p className="st-panel-sub">All responses</p>
-          <BarList items={dist} color={SERIES.violet} />
+          <BarList items={dist} color={SERIES.teal} />
         </div>
       </>
     );
@@ -50,7 +50,7 @@ export default function SurveyDetail() {
     summary = (
       <>
         <div className="st-tiles">
-          <StatTile label="Responses" value={responses.length.toLocaleString()} accent="teal" />
+          <StatTile label="Responses" value={responses.length.toLocaleString()} accent="indigo" />
         </div>
         <div className="st-panel" style={{ marginBottom: 12 }}>
           <h3 className="st-panel-title">Answer breakdown</h3>
@@ -59,7 +59,7 @@ export default function SurveyDetail() {
             items={[...counts.entries()]
               .sort((a, b) => b[1] - a[1])
               .map(([label, value]) => ({ label, value }))}
-            color={SERIES.teal}
+            color={SERIES.indigo}
           />
         </div>
       </>
@@ -67,7 +67,7 @@ export default function SurveyDetail() {
   } else {
     summary = (
       <div className="st-tiles">
-        <StatTile label="Responses" value={responses.length.toLocaleString()} accent="teal" />
+        <StatTile label="Responses" value={responses.length.toLocaleString()} accent="indigo" />
       </div>
     );
   }
@@ -78,9 +78,9 @@ export default function SurveyDetail() {
         <Link to="/app/surveys" className="st-btn st-btn-ghost">
           ← All surveys
         </Link>
-        <span className="st-pill st-pill-violet">{survey.name}</span>
+        <span className="st-pill st-pill-teal">{survey.name}</span>
         {survey.status === "active" ? (
-          <span className="st-pill st-pill-teal">Active</span>
+          <span className="st-pill st-pill-indigo">Active</span>
         ) : (
           <span className="st-pill st-pill-amber">Paused</span>
         )}

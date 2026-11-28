@@ -110,9 +110,9 @@ export default function Recordings() {
                   <td>{fmtDuration(r.durationSec)}</td>
                   <td>
                     {r.reachedCheckout ? (
-                      <span className="st-pill st-pill-teal">Checkout</span>
+                      <span className="st-pill st-pill-indigo">Checkout</span>
                     ) : r.addedToCart ? (
-                      <span className="st-pill st-pill-violet">Added to cart</span>
+                      <span className="st-pill st-pill-teal">Added to cart</span>
                     ) : (
                       <span className="st-pill st-pill-gray">Browsed</span>
                     )}

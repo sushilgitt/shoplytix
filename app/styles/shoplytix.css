@@ -1,27 +1,27 @@
 /* ============================================================
    Shoplytix Analytics — brand layer
-   Identity: deep-space navy + emerald teal, violet aurora accent.
+   Identity: ink-slate neutrals, indigo primary, teal and amber accents.
    Charts follow the data-viz method: recessive chrome, ink for
    text, series color only on marks.
    ============================================================ */
 
 :root {
-  --st-primary: #0c8a70;
-  --st-primary-strong: #0a7560;
-  --st-primary-soft: #e3f5f0;
-  --st-violet: #6e56cf;
-  --st-violet-soft: #efeafd;
-  --st-amber: #d97706;
-  --st-rose: #c43d6b;
-  --st-ink: #0b1626;
-  --st-ink-2: #51565e;
-  --st-muted: #898781;
-  --st-grid: #e7e6e0;
+  --st-primary: #3b5bdb;
+  --st-primary-strong: #2f4bc0;
+  --st-primary-soft: #edf2ff;
+  --st-teal: #0ca678;
+  --st-teal-soft: #e6faf3;
+  --st-amber: #f59f00;
+  --st-rose: #d6336c;
+  --st-ink: #111827;
+  --st-ink-2: #4b5563;
+  --st-muted: #6b7280;
+  --st-grid: #e5e7eb;
   --st-surface: #ffffff;
-  --st-page: #f6f7f5;
+  --st-page: #f7f8fa;
   --st-radius: 14px;
-  --st-shadow: 0 1px 2px rgba(11, 22, 38, 0.06), 0 4px 16px rgba(11, 22, 38, 0.05);
-  --st-hero-grad: linear-gradient(118deg, #0b1626 0%, #0d3b4f 45%, #0c8a70 100%);
+  --st-shadow: 0 1px 2px rgba(17, 24, 39, 0.06), 0 4px 16px rgba(17, 24, 39, 0.05);
+  --st-hero-grad: linear-gradient(118deg, #111827 0%, #1e2a5e 45%, #3b5bdb 100%);
 }
 
 /* ---------- Hero band ---------- */
@@ -42,7 +42,7 @@
   width: 300px;
   height: 300px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(110, 86, 207, 0.55) 0%, rgba(110, 86, 207, 0) 70%);
+  background: radial-gradient(circle, rgba(59, 91, 219, 0.55) 0%, rgba(59, 91, 219, 0) 70%);
   pointer-events: none;
 }
 .st-hero h1 {
@@ -116,8 +116,8 @@
   color: var(--st-muted);
   margin-top: 4px;
 }
-.st-accent-teal { --st-accent: var(--st-primary); }
-.st-accent-violet { --st-accent: var(--st-violet); }
+.st-accent-indigo { --st-accent: var(--st-primary); }
+.st-accent-teal { --st-accent: var(--st-teal); }
 .st-accent-amber { --st-accent: var(--st-amber); }
 .st-accent-rose { --st-accent: var(--st-rose); }
 
@@ -164,7 +164,7 @@
   white-space: nowrap;
   transform: translate(-50%, calc(-100% - 10px));
   z-index: 30;
-  box-shadow: 0 4px 14px rgba(11, 22, 38, 0.25);
+  box-shadow: 0 4px 14px rgba(17, 24, 39, 0.25);
 }
 .st-tooltip .st-tt-label { color: rgba(255, 255, 255, 0.65); }
 .st-legend {
@@ -220,7 +220,7 @@
 .st-funnel-fill {
   height: 100%;
   border-radius: 6px;
-  background: linear-gradient(90deg, var(--st-primary) 0%, #11a98a 100%);
+  background: linear-gradient(90deg, var(--st-primary) 0%, #0ca678 100%);
   min-width: 3px;
 }
 .st-funnel-count { font-size: 12.5px; font-weight: 700; color: var(--st-ink); text-align: right; font-variant-numeric: tabular-nums; }
@@ -258,10 +258,10 @@
   font-size: 11.5px;
   font-weight: 600;
 }
-.st-pill-teal { background: var(--st-primary-soft); color: var(--st-primary-strong); }
-.st-pill-violet { background: var(--st-violet-soft); color: #4c3ba6; }
-.st-pill-gray { background: #eef0ee; color: var(--st-ink-2); }
-.st-pill-amber { background: #fdf0e0; color: #92500a; }
+.st-pill-indigo { background: var(--st-primary-soft); color: var(--st-primary-strong); }
+.st-pill-teal { background: var(--st-teal-soft); color: #0b8a62; }
+.st-pill-gray { background: #eef1f5; color: var(--st-ink-2); }
+.st-pill-amber { background: #fff4e0; color: #8a5a00; }
 
 /* ---------- Buttons (brand) ---------- */
 .st-btn {
@@ -282,8 +282,8 @@
 .st-btn-primary:hover { background: var(--st-primary-strong); }
 .st-btn-ghost { background: transparent; color: var(--st-primary-strong); border: 1px solid var(--st-primary); }
 .st-btn-ghost:hover { background: var(--st-primary-soft); }
-.st-btn-danger { background: #fdeaea; color: #a32222; }
-.st-btn-danger:hover { background: #f8d7d7; }
+.st-btn-danger { background: #fde8ef; color: #b02a2a; }
+.st-btn-danger:hover { background: #fbd5e1; }
 .st-btn:active { transform: translateY(1px); }
 
 /* ---------- Empty state ---------- */
@@ -355,16 +355,16 @@
   justify-content: center;
   background: repeating-linear-gradient(
     45deg,
-    #f6f7f9,
-    #f6f7f9 14px,
-    #eef0f3 14px,
-    #eef0f3 28px
+    #f7f8fa,
+    #f7f8fa 14px,
+    #eef1f5 14px,
+    #eef1f5 28px
   );
 }
 .st-snap-empty p {
   max-width: 420px;
   text-align: center;
-  color: #4a5361;
+  color: #374151;
   font-size: 14px;
   font-weight: 500;
   padding: 18px 22px;

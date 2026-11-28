@@ -4,9 +4,9 @@
   align-items: center;
   justify-content: center;
   background:
-    radial-gradient(900px 500px at 85% -10%, rgba(110, 86, 207, 0.35) 0%, rgba(110, 86, 207, 0) 60%),
-    linear-gradient(130deg, #0b1626 0%, #0d3b4f 55%, #0c8a70 130%);
-  font-family: Inter, system-ui, -apple-system, sans-serif;
+    radial-gradient(900px 500px at 85% -10%, rgba(59, 91, 219, 0.35) 0%, rgba(59, 91, 219, 0) 60%),
+    linear-gradient(130deg, #111827 0%, #1e2a5e 55%, #3b5bdb 130%);
+  font-family: Manrope, system-ui, -apple-system, sans-serif;
   padding: 24px;
 }
 
@@ -74,19 +74,19 @@
   outline: none;
 }
 .input::placeholder { color: rgba(255, 255, 255, 0.45); }
-.input:focus { border-color: #4fd8ba; }
+.input:focus { border-color: #5ce0c4; }
 
 .button {
   padding: 11px 22px;
   border-radius: 10px;
   border: none;
-  background: #0c8a70;
+  background: #3b5bdb;
   color: #fff;
   font-size: 14px;
   font-weight: 700;
   cursor: pointer;
 }
-.button:hover { background: #11a98a; }
+.button:hover { background: #0ca678; }
 
 .list {
   list-style: none;
@@ -108,7 +108,7 @@
   position: absolute;
   left: 0;
   top: 0;
-  color: #4fd8ba;
+  color: #5ce0c4;
   font-weight: 700;
 }
 .list strong { color: #fff; }

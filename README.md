@@ -3,7 +3,7 @@
 Visitor analytics for Shopify storefronts: session recordings, click & scroll
 heatmaps, conversion funnels, traffic breakdowns and on-site surveys — in the
 style of Lucky Orange, rebuilt from scratch with its own design system
-(deep-space navy + emerald teal + violet aurora).
+(ink-slate neutrals, indigo primary, teal and amber accents).
 
 ## Architecture
 

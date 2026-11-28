@@ -82,17 +82,17 @@ export default function Dashboard() {
       ) : null}
 
       <div className="st-tiles">
-        <StatTile label="Sessions" value={totals.sessions.toLocaleString()} accent="teal" />
-        <StatTile label="Unique visitors" value={totals.visitors.toLocaleString()} accent="violet" />
+        <StatTile label="Sessions" value={totals.sessions.toLocaleString()} accent="indigo" />
+        <StatTile label="Unique visitors" value={totals.visitors.toLocaleString()} accent="teal" />
         <StatTile label="Page views" value={totals.pageviews.toLocaleString()} accent="amber" />
         <StatTile label="Avg. session" value={fmtDuration(totals.avgDuration)} accent="rose" />
-        <StatTile label="Recordings" value={totals.recordings.toLocaleString()} accent="teal" />
+        <StatTile label="Recordings" value={totals.recordings.toLocaleString()} accent="indigo" />
       </div>
 
       <div className="st-panel">
         <h3 className="st-panel-title">Sessions over time</h3>
         <p className="st-panel-sub">Storefront sessions per day, last {days} days</p>
-        <LineChart data={overview.sessionsPerDay} color={SERIES.teal} />
+        <LineChart data={overview.sessionsPerDay} color={SERIES.indigo} />
       </div>
 
       <div className="st-grid-2" style={{ marginTop: 12 }}>
@@ -112,12 +112,12 @@ export default function Dashboard() {
         <div className="st-panel">
           <h3 className="st-panel-title">Top pages</h3>
           <p className="st-panel-sub">Most viewed pages in range</p>
-          <BarList items={overview.topPages} color={SERIES.teal} />
+          <BarList items={overview.topPages} color={SERIES.indigo} />
         </div>
         <div className="st-panel">
           <h3 className="st-panel-title">Traffic sources</h3>
           <p className="st-panel-sub">Referrer domains of incoming sessions</p>
-          <BarList items={overview.referrers} color={SERIES.violet} />
+          <BarList items={overview.referrers} color={SERIES.teal} />
         </div>
       </div>
 

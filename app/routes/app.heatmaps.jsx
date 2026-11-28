@@ -19,10 +19,10 @@ export const loader = async ({ request }) => {
 // Classic thermal ramp for click density — a sequential multi-stop scale where
 // hotter = more clicks; the legend below the stage names both ends.
 const HEAT_STOPS = [
-  [0.25, [12, 138, 112]],
-  [0.55, [217, 166, 6]],
-  [0.85, [217, 199, 6]],
-  [1.0, [196, 61, 61]],
+  [0.25, [12, 166, 120]],
+  [0.55, [245, 159, 0]],
+  [0.85, [247, 103, 7]],
+  [1.0, [224, 49, 49]],
 ];
 
 function drawHeat(canvas, clicks, width, height) {
@@ -76,10 +76,10 @@ function drawScroll(canvas, scrollReach, width, height) {
   for (let i = 0; i < 10; i++) {
     const pct = scrollReach[i + 1]?.pct ?? 0;
     const heat = pct / 100;
-    ctx.fillStyle = `rgba(${Math.round(196 - heat * 184)}, ${Math.round(61 + heat * 77)}, ${Math.round(61 + heat * 51)}, 0.42)`;
+    ctx.fillStyle = `rgba(${Math.round(59 + heat * 165)}, ${Math.round(91 - heat * 42)}, ${Math.round(219 - heat * 170)}, 0.42)`;
     ctx.fillRect(0, i * bandH, width, bandH);
-    ctx.fillStyle = "#0b1626";
-    ctx.font = "600 13px Inter, system-ui, sans-serif";
+    ctx.fillStyle = "#111827";
+    ctx.font = "600 13px Manrope, system-ui, sans-serif";
     ctx.fillText(`${pct}% reach ${ (i + 1) * 10 }%`, 12, i * bandH + 20);
   }
 }
@@ -339,13 +339,13 @@ export default function Heatmaps() {
             {mode === "clicks" ? (
               <>
                 <span className="st-legend-item">
-                  <span className="st-swatch" style={{ background: "#0c8a70" }} /> fewer clicks
+                  <span className="st-swatch" style={{ background: "#0ca678" }} /> fewer clicks
                 </span>
                 <span className="st-legend-item">
-                  <span className="st-swatch" style={{ background: "#d9a606" }} /> more clicks
+                  <span className="st-swatch" style={{ background: "#f59f00" }} /> more clicks
                 </span>
                 <span className="st-legend-item">
-                  <span className="st-swatch" style={{ background: "#c43d3d" }} /> hottest
+                  <span className="st-swatch" style={{ background: "#e03131" }} /> hottest
                 </span>
                 <span style={{ color: "var(--st-muted)" }}>
                   Based on {heatmap.clicks.length.toLocaleString()} clicks across {heatmap.views.toLocaleString()} views.

@@ -98,14 +98,14 @@ export default function RecordingReplay() {
         <Link to="/app/recordings" className="st-btn st-btn-ghost">
           ← All recordings
         </Link>
-        <span className="st-pill st-pill-teal">
+        <span className="st-pill st-pill-indigo">
           {new Date(meta.startedAt).toLocaleString()}
         </span>
         <span className="st-pill st-pill-gray">
           {meta.device} · {meta.browser} · {meta.os}
         </span>
         <span className="st-pill st-pill-gray">{meta.country || "Unknown region"}</span>
-        <span className="st-pill st-pill-violet">
+        <span className="st-pill st-pill-teal">
           {meta.pageCount} pages · {fmtDuration(meta.durationSec)}
         </span>
       </div>

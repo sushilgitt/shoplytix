@@ -383,27 +383,27 @@
 
   var SURVEY_CSS =
     ".st-sv{position:fixed;right:18px;bottom:18px;z-index:2147483000;width:320px;max-width:calc(100vw - 36px);" +
-    "background:#fff;border-radius:16px;box-shadow:0 8px 40px rgba(11,22,38,.28);overflow:hidden;" +
-    "font-family:Inter,system-ui,-apple-system,sans-serif;animation:stSvIn .3s ease}" +
+    "background:#fff;border-radius:16px;box-shadow:0 8px 40px rgba(17, 24, 39,.28);overflow:hidden;" +
+    "font-family:Manrope,system-ui,-apple-system,sans-serif;animation:stSvIn .3s ease}" +
     "@keyframes stSvIn{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}" +
-    ".st-sv-head{background:linear-gradient(118deg,#0b1626 0%,#0d3b4f 55%,#0c8a70 130%);color:#fff;padding:14px 16px;" +
+    ".st-sv-head{background:linear-gradient(118deg,#111827 0%,#1e2a5e 55%,#3b5bdb 130%);color:#fff;padding:14px 16px;" +
     "display:flex;justify-content:space-between;align-items:flex-start;gap:10px}" +
     ".st-sv-q{font-size:13.5px;font-weight:600;line-height:1.45;margin:0}" +
     ".st-sv-x{background:none;border:none;color:rgba(255,255,255,.7);font-size:16px;cursor:pointer;line-height:1;padding:0}" +
     ".st-sv-body{padding:14px 16px}" +
-    ".st-sv textarea{width:100%;box-sizing:border-box;border:1px solid #e3e3de;border-radius:10px;padding:9px 11px;" +
+    ".st-sv textarea{width:100%;box-sizing:border-box;border:1px solid #e5e7eb;border-radius:10px;padding:9px 11px;" +
     "font-size:13px;font-family:inherit;resize:vertical;min-height:64px}" +
-    ".st-sv-btn{display:block;width:100%;margin-top:10px;background:#0c8a70;color:#fff;border:none;border-radius:10px;" +
+    ".st-sv-btn{display:block;width:100%;margin-top:10px;background:#3b5bdb;color:#fff;border:none;border-radius:10px;" +
     "padding:10px;font-size:13px;font-weight:700;cursor:pointer}" +
-    ".st-sv-btn:hover{background:#0a7560}" +
+    ".st-sv-btn:hover{background:#2f4bc0}" +
     ".st-sv-stars{display:flex;gap:6px;justify-content:center;font-size:26px}" +
-    ".st-sv-star{cursor:pointer;color:#d7d7d2;background:none;border:none;padding:2px;font-size:26px;line-height:1}" +
-    ".st-sv-star.on{color:#d97706}" +
-    ".st-sv-choice{display:block;width:100%;margin-bottom:8px;background:#f3f6f4;border:1px solid #e3e3de;" +
+    ".st-sv-star{cursor:pointer;color:#d1d5db;background:none;border:none;padding:2px;font-size:26px;line-height:1}" +
+    ".st-sv-star.on{color:#f59f00}" +
+    ".st-sv-choice{display:block;width:100%;margin-bottom:8px;background:#f3f4f6;border:1px solid #e5e7eb;" +
     "border-radius:10px;padding:10px;font-size:13px;cursor:pointer;text-align:left;font-family:inherit}" +
-    ".st-sv-choice:hover{background:#e3f5f0;border-color:#0c8a70}" +
-    ".st-sv-thanks{padding:22px 16px;text-align:center;font-size:13.5px;color:#0b1626}" +
-    ".st-sv-brand{font-size:10px;color:#9a9a94;text-align:right;padding:0 16px 10px}";
+    ".st-sv-choice:hover{background:#edf2ff;border-color:#3b5bdb}" +
+    ".st-sv-thanks{padding:22px 16px;text-align:center;font-size:13.5px;color:#111827}" +
+    ".st-sv-brand{font-size:10px;color:#9ca3af;text-align:right;padding:0 16px 10px}";
 
   function surveyDone(id) {
     try {

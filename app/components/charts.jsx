@@ -5,18 +5,18 @@
 // ends, and every plotted chart ships a hover tooltip.
 import { useMemo, useRef, useState } from "react";
 
-const INK = "#0b1626";
-const MUTED = "#898781";
-const GRID = "#e7e6e0";
+const INK = "#111827";
+const MUTED = "#6b7280";
+const GRID = "#e5e7eb";
 
 export const SERIES = {
-  teal: "#0c8a70",
-  violet: "#6e56cf",
-  amber: "#d97706",
-  rose: "#c43d6b",
+  indigo: "#3b5bdb",
+  teal: "#0ca678",
+  amber: "#f59f00",
+  rose: "#d6336c",
 };
 
-export function StatTile({ label, value, sub, accent = "teal" }) {
+export function StatTile({ label, value, sub, accent = "indigo" }) {
   return (
     <div className={`st-tile st-accent-${accent}`}>
       <div className="st-tile-label">{label}</div>
@@ -28,7 +28,7 @@ export function StatTile({ label, value, sub, accent = "teal" }) {
 
 // Single-series line chart with area wash and crosshair tooltip.
 // data: [{ label, value }]
-export function LineChart({ data, color = SERIES.teal, height = 220, formatValue }) {
+export function LineChart({ data, color = SERIES.indigo, height = 220, formatValue }) {
   const wrapRef = useRef(null);
   const [hover, setHover] = useState(null);
   const W = 680;
@@ -136,7 +136,7 @@ export function LineChart({ data, color = SERIES.teal, height = 220, formatValue
 
 // Donut for ≤4 categories (devices). Legend + per-slice hover tooltip;
 // the center carries the total.
-export function DonutChart({ data, colors = [SERIES.teal, SERIES.violet, SERIES.amber, SERIES.rose], size = 190 }) {
+export function DonutChart({ data, colors = [SERIES.indigo, SERIES.teal, SERIES.amber, SERIES.rose], size = 190 }) {
   const [hover, setHover] = useState(null);
   const total = data.reduce((a, d) => a + d.value, 0);
   const R = 80;
@@ -204,7 +204,7 @@ export function DonutChart({ data, colors = [SERIES.teal, SERIES.violet, SERIES.
 
 // Labeled horizontal bar list (top pages, referrers, countries). The value is
 // printed on every row, which is the direct-label relief for bar color.
-export function BarList({ items, color = SERIES.teal, formatValue }) {
+export function BarList({ items, color = SERIES.indigo, formatValue }) {
   const max = Math.max(1, ...items.map((i) => i.value));
   const fmt = formatValue || ((v) => v.toLocaleString());
   if (!items.length) {
