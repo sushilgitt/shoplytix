@@ -1,0 +1,23 @@
+<script
+  src="{{ 'shoplytix.js' | asset_url }}"
+  defer
+  data-shoplytix
+  data-proxy="{{ block.settings.proxy_path | default: '/apps/shoptrace' }}"
+  data-record-src="{{ 'shoplytix-record.js' | asset_url }}"
+></script>
+
+{% schema %}
+{
+  "name": "Shoplytix Tracker",
+  "target": "body",
+  "settings": [
+    {
+      "type": "text",
+      "id": "proxy_path",
+      "label": "App proxy path",
+      "info": "Only change this if you customized the Shoplytix app proxy URL in Settings → Apps.",
+      "default": "/apps/shoptrace"
+    }
+  ]
+}
+{% endschema %}
