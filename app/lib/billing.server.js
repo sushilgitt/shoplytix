@@ -5,15 +5,16 @@
 // subscription through the Partner API and send merchants to the hosted page
 // when they don't have one. No Billing API mutations are involved.
 //
-// Plan handles expected in the dashboard: starter ($15), growth ($30),
-// scale ($61) — monthly. The gate is a no-op until the Partner API env vars
+// Plan handles expected in the dashboard: free ($0), starter ($15),
+// growth ($30), scale ($61) — monthly. The gate is a no-op until the Partner API env vars
 // are configured, so the app keeps working before plans are published.
 
 const PARTNER_API_VERSION = "2026-07";
 
-export const APP_HANDLE = process.env.SHOPIFY_APP_HANDLE || "shoptrace-analytics";
+export const APP_HANDLE = process.env.SHOPIFY_APP_HANDLE || "shoplytix";
 
 export const PLANS = {
+  free: { name: "Free", price: 0 },
   starter: { name: "Starter", price: 15 },
   growth: { name: "Growth", price: 30 },
   scale: { name: "Scale", price: 61 },
