@@ -4,7 +4,6 @@ import { AppProvider as ShopifyAppProvider } from "@shopify/shopify-app-react-ro
 import { AppProvider as PolarisAppProvider } from "@shopify/polaris";
 import { authenticate } from "../shopify.server";
 import {
-  billingEnabled,
   getSubscription,
   invalidateSubscriptionCache,
   planSelectionUrl,
@@ -32,7 +31,7 @@ export const loader = async ({ request }) => {
     plan: subscription.plan,
     planHandle: subscription.planHandle,
     trialEndsAt: subscription.trialEndsAt || null,
-    showPlansLink: billingEnabled(),
+    showPlansLink: true,
   };
 };
 
