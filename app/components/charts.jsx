@@ -103,7 +103,15 @@ export function LineChart({ data, color = SERIES.indigo, height = 220, formatVal
         <path d={linePath} fill="none" stroke={color} strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
         {points.map((p, i) =>
           i % step === 0 || i === points.length - 1 ? (
-            <text key={i} x={p.x} y={H - 8} textAnchor="middle" fontSize="10.5" fill={MUTED}>
+            <text
+              key={i}
+              x={p.x}
+              y={H - 8}
+              // The last label sits on the right edge; centring it clips the text.
+              textAnchor={i === points.length - 1 ? "end" : "middle"}
+              fontSize="10.5"
+              fill={MUTED}
+            >
               {p.label}
             </text>
           ) : null,
